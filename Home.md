@@ -1,6 +1,6 @@
 Here, in Handmade FTW Wiki, I will try to address important questions about using the library:
 
-## How to setup the environment for an existing workspace?
+## How to setup the environment for my workspace?
 - It is as simple as cloning the project and creating an environment variable called **HFTW_PATH** pointing to the root directory of the library.
 
 ## How to create new project using your workspace style?
