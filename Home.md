@@ -4,13 +4,13 @@ Here, in Handmade FTW Wiki, I will try to address important questions about usin
 - It is as simple as cloning the project and creating an environment variable called **HFTW_PATH** pointing to the root directory of the library.
 
 **How to create new project using your workspace style?**
-- Create folder containing all your new **hftw** style projects
-- Append the folder to your **%PATH%** environment variable.
-- Copy tools from `hftw tools\` folder to the newly created directory. (Except __updocs.scr__)
-- Make sure you have Microsoft Visual Studio 2015 14.0 x64 installed.
-- If not, edit **msvc.bat** to suit your tools.
-- Create new folder containing your project. Let's call it **example**.
-- Create **build.bat** batch file containing the following script formula:
+1. Create folder containing all your new **hftw** style projects.
+1. Append the folder to your **%PATH%** environment variable.
+1. Copy tools from `hftw tools\` folder to the newly created directory. (Except __updocs.scr__)
+1. Make sure you have Microsoft Visual Studio 2015 14.0 x64 installed.
+1. If not, edit **msvc.bat** to suit your tools.
+1. Create new folder containing your project. Let's call it **example**.
+1. Create **build.bat** batch file containing the following script formula:
 ```
 @echo off
 set LIBS="<used libraries to link against>"
@@ -28,5 +28,5 @@ pushd build
 msvc.bat ../example_main.c D %LIBS%
 popd
 ```
-- Create any additional batch files to improve your productivity, as you see fit.
-- Include __hftw.h__ header file in your **example_main.c** to start using the library.
+1. Create any additional batch files to improve your productivity, as you see fit.
+1. Include __hftw.h__ header file in your **example_main.c** to start using the library.
