@@ -19,6 +19,8 @@ Here, in Handmade FTW Wiki, I will try to address important questions about usin
 	if not exist build mkdir build
 	pushd build
 	msvc.bat ../<source file name> <D -- Debug Mode; R -- Release Mode> %LIBS%
+        OR if msvc.bat is not in %PATH% but in project's root directory:
+        ../msvc.bat ../<source file name> <D -- Debug Mode; R -- Release Mode> %LIBS%
 	popd
 	
 	Example:
