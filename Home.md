@@ -33,3 +33,9 @@ Here, in Handmade FTW Wiki, I will try to address important questions about usin
 	```
 8. Create any additional batch files to improve your productivity, as you see fit.
 9. Include __hftw.h__ header file in your **example_main.c** to start using the library.
+
+## How to use this library in an existing Visual Studio project.
+1. Add hftw to your include directories / add hftw to your project and include all header files.
+1. Copy all preprocessor warning directives from variable __WARN__ in __msvc.bat__ to __C/C++__ -> __Command Line__.
+1. (Optional) Copy __OPTS__ directives in __msvc.bat__ to the same place if required, or update project accordingly.
+1. (Optional) Add additional linked libraries to your __Linker__ -> __Input__ -> __Additional Dependencies__.
