@@ -6,11 +6,11 @@ Here, in Handmade FTW Wiki, I will try to address important questions about usin
 ## How to create new project using your workspace style?
 1. Create folder containing all your new **hftw** style projects.
 1. Append the folder to your **%PATH%** environment variable.
-  1. **OR** Create single project folder and copy all the tools from `hftw tools\` folder to the project folder. Then skip to 4.
+  1. **OR** Create single project folder and copy all the tools from `hftw tools\` folder to the project folder. Then skip to 5.
 1. Copy tools from `hftw tools\` folder to the newly created directory. (Except __updocs.scr__)
+1. Create new folder containing your project. Let's call it **example**.
 1. Make sure you have Microsoft Visual Studio 2015 14.0 x64 installed.
 1. If not, edit **msvc.bat** to suit your tools.
-1. Create new folder containing your project. Let's call it **example**.
 1. Create **build.bat** batch file containing the following script formula:
 	```
 	@echo off
